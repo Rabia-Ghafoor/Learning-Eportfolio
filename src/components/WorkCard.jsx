@@ -1,0 +1,3 @@
+import Icon from './Icon.jsx';
+import { asset } from '../data/site.js';
+export default function WorkCard({ item, index = 0 }) { return <a className="work-card" href={`#${item.path}`}><div className="work-art">{item.image ? <img src={asset(item.image)} alt=""/> : <><span className="work-number">{String(index + 1).padStart(2, '0')}</span><div className="work-orbit"/><span className="work-spark"><Icon name={item.slug === 'podcast' ? 'mic' : 'file'} size={58}/></span></>}</div><div className="work-content"><span className="eyebrow">{item.category}</span><h3>{item.title}</h3><p>{item.description}</p><span className="text-link">View {item.version} <Icon name="diagonal" size={15}/></span></div></a>; }

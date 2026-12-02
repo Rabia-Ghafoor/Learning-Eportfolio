@@ -1,0 +1,21 @@
+const paths = {
+  download: <path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>,
+  search: <><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></>,
+  mic: <><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8"/></>,
+  file: <><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></>,
+  user: <><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></>,
+  spark: <path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5Z"/>,
+  book: <path d="M12 5C9 2 5 3 2 4v16c4-2 7-1 10 1 3-2 6-3 10-1V4c-3-1-7-2-10 1v16"/>,
+  sun: <><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></>,
+  moon: <path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/>,
+  chevron: <path d="m6 9 6 6 6-6"/>,
+  arrow: <path d="M4 12h15m-6-6 6 6-6 6"/>,
+  diagonal: <path d="M6 18 18 6M8 6h10v10"/>,
+  play: <path d="m8 5 12 7-12 7Z" fill="currentColor" stroke="none"/>,
+  pause: <><path d="M9 5v14M15 5v14" strokeWidth="3"/></>,
+  menu: <path d="M4 7h16M4 12h16M4 17h16"/>,
+  close: <path d="m6 6 12 12M18 6 6 18"/>,
+  settings: <><circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4M5 5l3 3m8 8 3 3M5 19l3-3m8-8 3-3"/></>,
+  up: <path d="m6 11 6-6 6 6m-6-6v14"/>,
+};
+export default function Icon({ name, size = 19 }) { return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]}</svg>; }

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Rabia Ghafoor's personal portfolio of writing, research and projects." />
+    <meta name="theme-color" content="#f7f4ee" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Rabia Ghafoor | Portfolio</title>
+    <script>
+      try { document.documentElement.dataset.theme = localStorage.getItem('rg-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch (_) {}
+      try { const size = Number(localStorage.getItem('rg-font-size') || '16'); if (Number.isFinite(size)) document.documentElement.style.fontSize = Math.min(24, Math.max(10, size)) + 'px'; } catch (_) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
