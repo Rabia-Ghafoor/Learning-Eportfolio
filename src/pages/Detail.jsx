@@ -13,7 +13,14 @@ export default function Detail({ item }) {
       <PdfViewer file={item.document} title={item.title}/>
       <h2>The Process</h2>
       {item.process?.length ? item.process.map((p,i)=><p key={i}>{p}</p>) : <p>Project process and learning notes will be added here.</p>}
-      <a className="secondary-button" href={`#/original/${item.slug}`}>View original version →</a>
-    </article>
-  </>;
+
+
+    <h2>Results</h2>
+    {item.process?.length ? item.process.map((p,i)=><p key={i}>{p}</p>) : <p>Project process and learning notes will be added here.</p>}
+
+    <h2>Significance</h2>
+    {item.process?.length ? item.process.map((p,i)=><p key={i}>{p}</p>) : <p>Project process and learning notes will be added here.</p>}
+          <a className="secondary-button" href={`#/original/${item.slug}`}>View original version →</a>
+        </article>
+      </>;
 }

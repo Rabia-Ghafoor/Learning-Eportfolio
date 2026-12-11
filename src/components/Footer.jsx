@@ -1,3 +1,9 @@
 import { site } from '../data/site.js';
-import Icon from './Icon.jsx';
-export default function Footer() { return <footer className="footer"><span>© {new Date().getFullYear()} {site.name}</span><span className="footer-note">{site.email ? <a href={`mailto:${site.email}`}>Get in touch at {site.email}</a> : "Learning ePortfolio"}</span><button onClick={() => window.scrollTo({ top: 0, behavior: document.documentElement.dataset.motion === 'off' || matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' })} className="text-link">Back to top <Icon name="up" size={15}/></button></footer>; }
+
+export default function Footer() {
+  return (
+    <footer className="footer">
+      <span>© {new Date().getFullYear()} {site.name}</span>
+    </footer>
+  );
+}
