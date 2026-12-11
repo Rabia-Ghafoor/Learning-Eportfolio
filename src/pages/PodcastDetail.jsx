@@ -33,13 +33,6 @@ export default function PodcastDetail({ item }) {
         <PdfViewer file={item.document} title="Podcast reflection essay"/>
       </section>
 
-      <section className="podcast-section prose">
-        <h2><span className="eyebrow">03 / </span>The Process</h2>
-        {item.process?.length
-          ? item.process.map((p, i) => <p key={i}>{p}</p>)
-          : <p>Podcast planning, research and learning notes will be added here.</p>}
-      </section>
-
       {item.version === 'revised' && (
         <>
           <section className="podcast-section prose">
