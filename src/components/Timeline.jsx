@@ -10,7 +10,7 @@ const units = [
 export default function Timeline() {
   return <section className="timeline-section" aria-labelledby="timeline-title">
     <div className="timeline-heading">
-      <span className="eyebrow">03 / MY LEARNING JOURNEY</span>
+      <span className="eyebrow"> MY LEARNING JOURNEY IN ENG-W131</span>
       <h2 id="timeline-title">Timeline<span className="accent">.</span></h2>
       <p>From Unit 1 to Unit 3, explore the development of my writing, research and reflection.</p>
     </div>

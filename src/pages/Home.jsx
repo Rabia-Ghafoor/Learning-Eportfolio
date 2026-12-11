@@ -1,5 +1,50 @@
 import { site, asset } from '../data/site.js';
 import Timeline from '../components/Timeline.jsx';
 import Icon from '../components/Icon.jsx';
-const sections = [{ label:'About Me', path:'/about', icon:'user', description:'Get to know me.' }, { label:'Original Projects', path:'/original', icon:'file', description:'Where my work began.' }, { label:'Revised Projects', path:'/revised', icon:'file', description:'How my work evolved.' }, { label:'Reflection', path:'/reflection', icon:'spark', description:'What I learned along the way.' }];
-export default function Home(){return <><section className="hero"><div className="hero-copy"><span className="eyebrow"><i className="status-dot"/> LEARNING EPORTFOLIO</span><h1>Rabia<br/><em>Ghafoor<span className="accent">.</span></em></h1><p className="hero-subtitle">{site.subtitle}</p><div className="hero-actions"><a className="primary-button" href="#/original">Explore my work <Icon name="arrow"/></a><a className="secondary-button" href="#/about">About Me</a></div></div><div className="hero-visual hero-figure-stage" aria-hidden="true"><img className="hero-floating-figure" src={asset("images/home-floating.png")} alt="" width="467" height="467" decoding="async"/></div></section><section className="intro"><div className="intro-art">{site.introductionImage ? <img src={asset(site.introductionImage)} alt="Introduction"/> : <Icon name="book" size={60}/>}</div><div><span className="eyebrow">01 / WELCOME</span><h2>Introduction</h2><p>{site.introduction}</p></div></section><section className="selected"><div className="section-heading"><div><span className="eyebrow">02 / EXPLORE</span><h2>My ePortfolio</h2></div></div><div className="section-grid">{sections.map(s=><a className="section-card" key={s.path} href={`#${s.path}`}><Icon name={s.icon} size={26}/><h3>{s.label}</h3><p>{s.description}</p><Icon name="diagonal"/></a>)}</div></section><Timeline/></>;}
+
+export default function Home() {
+  return (
+    <>
+      <section className="hero">
+        <div className="hero-copy">
+          <span className="eyebrow">
+            <i className="status-dot"/>
+            LEARNING EPORTFOLIO
+          </span>
+
+          <h1>
+            Rabia<br/>
+            <em>Ghafoor<span className="accent">.</span></em>
+          </h1>
+
+          <p className="hero-subtitle">{site.subtitle}</p>
+
+          <div className="hero-actions">
+            <a className="primary-button" href="#/original">
+              Explore my work <Icon name="arrow"/>
+            </a>
+            <a className="secondary-button" href="#/about">
+              About Me
+            </a>
+          </div>
+        </div>
+
+        <div
+          className="hero-visual hero-figure-stage"
+          aria-hidden="true"
+        >
+          <img
+            className="hero-floating-figure"
+            src={asset("images/home-floating.png")}
+            alt=""
+            width="467"
+            height="467"
+            decoding="async"
+          />
+        </div>
+      </section>
+
+      <Timeline/>
+    </>
+  );
+}

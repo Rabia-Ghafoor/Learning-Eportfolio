@@ -16,6 +16,6 @@ const revisedContent = {
 export const projects = versions.flatMap(v => assignments.map(a => ({
   ...a, ...(v.id === 'revised' ? revisedContent[a.slug] : originalContent[a.slug]),
   document: `documents/${v.id}/${a.filename}.pdf`,
-  audio: a.slug === 'podcast' ? `audio/${v.id}-podcast.mp3` : '',
+  audio: a.slug === 'podcast' ? `audio/${v.id}-podcast.wav` : '',
   version: v.id, versionLabel: v.label, path: `/${v.id}/${a.slug}`,
 })));

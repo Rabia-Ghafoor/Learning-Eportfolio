@@ -7,7 +7,7 @@ export const site = {
   about: '',
   reflection: '',
   email: '',
-  portrait: '', // images/rabia.jpg
+  portrait: 'images/headshot.jpeg',
   introductionImage: '', // images/campus.jpg
   gallery: [], // { path: 'images/photo.jpg', alt: 'Description' }
   music: 'music/ambient.mp3',
